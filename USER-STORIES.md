@@ -70,3 +70,40 @@ So that I can easily log out to keep my information secure.
 >Allows users to see animes that have just been released
 >would be displayed as FEATURED ANIMES
 
+
+# 2. List
+
+### Logged in users can Add anime from their personal list.
+"As a user, I want to Add Anime from my list, so that I can keep track of the anime Ive watched or have yet to watch".
+> ROUTE (“/list/:userId/add”)
+
+### Logged in users can delete to their anime watch list.
+"As a user, I want to Delete Anime from my list, so that I can keep track of the anime Ive watched or have yet to watch".
+	> ROUTE (“/list/:userId/edit”)
+
+### Logged in users can edit their anime watch list.
+"As a user, I want to Edit Anime from my list, so that I can keep track of the anime Ive watched or have yet to watch".
+	> ROUTE (“/list/:userId/edit”)
+
+# 3. WatchStatus
+
+### Logged in users can change their anime watch status.
+"As a (USER), I want to (CHANGE WATCH STATUS ), so that I can ( SEE WHAT ANIME I’VE WATCHED)"
+	> ROUTE (“/list/:userId/edit”)
+
+# 4. Reviews/Rating 
+
+### All users can click on animes to view a list of all reviews/ratings.
+"As a (USER), I want to (VIEW), so that I can (VIEW THE REVIEWS AND RATINGS FOR THAT ANIME AND FORM AN OPINION ON WHETHER OR NOT I’D LIKE TO WATCH IT)".
+	> ROUTE (“/reviews/:animeId”)
+
+### Logged in users can add reviews/ratings to their watched animes.
+"As a (REGISTERED USER), I want to (ADD REVIEWS AND RATINGS), so that I can (SHARE MY OPINIONS REGARDING SPECIFIC ANIMES ON A PUBLIC FORUM AND KEEP TRACK OF MY LIKES AND DISLIKES)".
+> ROUTE (“/reviews/:animeId/add”)
+
+### **When a logged in user reviews/rates an anime, that rating affects the anime’s overall rating
+"As a (REGISTERED USER), I want to (RATE AND REVIEW ANIMES), so that I can (INFLUENCE PUBLIC OPINION ABOUT THAT ANIME AND HAVE MY OPINION REGARDING THAT ANIME HEARD)".
+> ROUTE (same as add reviews/ratings)
+
+
+
