@@ -32,3 +32,41 @@ As a logged in user, I want to log out via an easy to find log out button on the
 While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
+
+# 1. Animes
+
+### Anyone can see animes displayed from database on splash page .
+
+"As a UNREGISTERED/UNAUTHORIZED USER, I want to BE ABLE TO SEE ALL AVAILABLE ANIMES ".
+	> ROUTE (“/”)
+
+### Anyone can get information about a specific anime.
+"As a UNREGISTERED/UNAUTHORIZED USER, I want toCLICK ON A SPECIFIC ANIME, so that I can INDIVIDUAL DETAILS ON THAT ANIME".
+	> ROUTE (“/animes/:animeId”)
+	>anyone can do more research about a specific anime 
+
+### Registered users can view add unlisted animes to spalsh page/(and maybe database).
+"As a REGISTED USER, I want to   BE ABLE TO ADD UNLISTED ANIMES ".
+> ROUTE (“/animes/add”)
+>Allows users to add animes that aren’t listed in database
+>would be displayed as UNLISTED ANIMES
+
+### Registered users can edit unlisted animes to render on spalsh page
+"As a REGISTED USER, I want to   BE ABLE TO EDIT ANIMES ON UNLISTED ANIMES ".
+> ROUTE (“/animes/:animeId/edit”)
+>Allows users to edit animes that aren’t listed in database
+>would be displayed under UNLISTED ANIMES
+
+### Registered users can delete unlisted animes .
+"As a REGISTED USER, I want to   BE ABLE TO DELETE ANIMES ON UNLISTED ANIMES ".
+> ROUTE (“/animes/:animeId/delete”)
+>Allows users to delete animes that aren’t listed in database
+>would be DELETED from UNLISTED ANIMES
+
+
+### **OPTIONAL: All users can view a sampling of the most recent animes added to database on mainpage.
+"As a UNREGISTERED/UNAUTHORIZED USER, I want to   BE ABLE TO SEE RECENTLY ADDED ANIMES)".
+> ROUTE (“/”)
+>Allows users to see animes that have just been released
+>would be displayed as FEATURED ANIMES
+
