@@ -1,0 +1,1 @@
+![](https://github.com/FremaAwuku/FoodHub-Project/blob/main/DATABASE%20SCHEMA.png)
