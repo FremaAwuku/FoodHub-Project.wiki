@@ -1,1 +1,0 @@
-![](https://files.slack.com/files-pri/T03GU501J-F028U8DCTPY/database_schema.png)
