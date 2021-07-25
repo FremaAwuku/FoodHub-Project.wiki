@@ -15,21 +15,21 @@ Logged out users are directed to a page displaying database of animes.
 
 
 
-#1. Restaurants
+# 1. Restaurants
 Anyone can see restaurants displayed from the database on the main page .
 
 Anyone can get information about a specific restaurant.
 
 **All users can view a sampling of the most recent restaurants added to the database on the mainpage.
 
-#2. List
+# 2. List
 Logged in users can CRUD restaurants from their personal list.
 
 Logged in users can add to their restaurant visit list.
 
 Logged in users can log if they’ve visited a restaurant..
 
-#3. Reviews/Rating 
+# 3. Reviews/Rating 
 All users can click on restaurants to view a list of all reviews/ratings.
 
 Logged in users can add reviews/ratings to their visited restaurants.
