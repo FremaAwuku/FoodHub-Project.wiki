@@ -30,79 +30,62 @@ So that I can test the site's features and functionality without needing to stop
 # Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
 
-# 1. Animes
+# 1. Restaurants
 
-### Anyone can see animes displayed from database on splash page .
+### Anyone can see restaurants displayed from database on splash page .
 
-"As a UNREGISTERED/UNAUTHORIZED USER, I want to BE ABLE TO SEE ALL AVAILABLE ANIMES ".
+"As a UNREGISTERED/UNAUTHORIZED USER, I want to BE ABLE TO SEE ALL AVAILABLE Restaurants ".
 	> ROUTE (“/”)
 
-### Anyone can get information about a specific anime.
-"As a UNREGISTERED/UNAUTHORIZED USER, I want toCLICK ON A SPECIFIC ANIME, so that I can INDIVIDUAL DETAILS ON THAT ANIME".
-	> ROUTE (“/animes/:animeId”)
-	>anyone can do more research about a specific anime 
+### Anyone can get information about a specific restaurant.
+"As a UNREGISTERED/UNAUTHORIZED USER, I want to CLICK ON A SPECIFIC RESTAURANT, so that I can INDIVIDUAL DETAILS ON THAT restaurant".
+	> ROUTE (“/restaurants/:restaurantId”)
+	>anyone can do more research about a specific restaurant 
 
-### Registered users can view add unlisted animes to spalsh page/(and maybe database).
+### Registered users can view add unlisted restaurants to spalsh page/(and maybe database).
 "As a REGISTED USER, I want to   BE ABLE TO ADD UNLISTED ANIMES ".
-> ROUTE (“/animes/add”)
->Allows users to add animes that aren’t listed in database
->would be displayed as UNLISTED ANIMES
+> ROUTE (“/restaurant/add”)
+>Allows users to add restaurants that aren’t listed in database
+>would be displayed as UNLISTED restaurants
 
-### Registered users can edit unlisted animes to render on spalsh page
-"As a REGISTED USER, I want to   BE ABLE TO EDIT ANIMES ON UNLISTED ANIMES ".
-> ROUTE (“/animes/:animeId/edit”)
->Allows users to edit animes that aren’t listed in database
->would be displayed under UNLISTED ANIMES
+### Registered users can edit unlisted restaurants to render on spalsh page
+"As a REGISTED USER, I want to   BE ABLE TO EDIT restaurants ON UNLISTED ANIMES ".
+> ROUTE (“/restaurants/:restaurantid/edit”)
+>Allows users to edit restaurants that aren’t listed in database
+>would be displayed under UNLISTED restaurants
 
-### Registered users can delete unlisted animes .
-"As a REGISTED USER, I want to   BE ABLE TO DELETE ANIMES ON UNLISTED ANIMES ".
-> ROUTE (“/animes/:animeId/delete”)
->Allows users to delete animes that aren’t listed in database
->would be DELETED from UNLISTED ANIMES
-
-
-### **OPTIONAL: All users can view a sampling of the most recent animes added to database on mainpage.
-"As a UNREGISTERED/UNAUTHORIZED USER, I want to   BE ABLE TO SEE RECENTLY ADDED ANIMES)".
-> ROUTE (“/”)
->Allows users to see animes that have just been released
->would be displayed as FEATURED ANIMES
+### Registered users can delete unlisted restaurants .
+"As a REGISTED USER, I want to   BE ABLE TO DELETE restaurants ON UNLISTED restaurants".
+> ROUTE (“/restaurants/:restaurantId/delete”)
+>Allows users to delete restaurants that aren’t listed in database
+>would be DELETED from UNLISTED restaurants
 
 
 # 2. List
 
-### Logged in users can Add anime from their personal list.
-"As a user, I want to Add Anime from my list, so that I can keep track of the anime Ive watched or have yet to watch".
-> ROUTE (“/list/:userId/add”)
-
-### Logged in users can delete to their anime watch list.
-"As a user, I want to Delete Anime from my list, so that I can keep track of the anime Ive watched or have yet to watch".
+### Logged in users can delete to their visited or haven't yet  restaurants list.
+"As a user, I want to Delete a restaurant from my list, so that I can keep track of the restaurants I've visited or haven't yet".
 	> ROUTE (“/list/:userId/edit”)
 
-### Logged in users can edit their anime watch list.
-"As a user, I want to Edit Anime from my list, so that I can keep track of the anime Ive watched or have yet to watch".
+### Logged in users can edit their restaurants list.
+"As a user, I want to Edit restaurants  from my list, so that I can keep track of the restaurants I've visited or haven't yet.".
 	> ROUTE (“/list/:userId/edit”)
 
-# 3. WatchStatus
-
-### Logged in users can change their anime watch status.
-"As a (USER), I want to (CHANGE WATCH STATUS ), so that I can ( SEE WHAT ANIME I’VE WATCHED)"
-	> ROUTE (“/list/:userId/edit”)
 
 # 4. Reviews/Rating 
 
-### All users can click on animes to view a list of all reviews/ratings.
-"As a (USER), I want to (VIEW), so that I can (VIEW THE REVIEWS AND RATINGS FOR THAT ANIME AND FORM AN OPINION ON WHETHER OR NOT I’D LIKE TO WATCH IT)".
-	> ROUTE (“/reviews/:animeId”)
+### All users can click on restaurants to view a list of all reviews/ratings.
+"As a (USER), I want to (VIEW), so that I can (VIEW THE REVIEWS AND RATINGS FOR THAT restaurants AND FORM AN OPINION ON WHETHER OR NOT I’D LIKE TO EATE THERE.)".
+	> ROUTE (“/reviews/:restaurantId”)
 
-### Logged in users can add reviews/ratings to their watched animes.
-"As a (REGISTERED USER), I want to (ADD REVIEWS AND RATINGS), so that I can (SHARE MY OPINIONS REGARDING SPECIFIC ANIMES ON A PUBLIC FORUM AND KEEP TRACK OF MY LIKES AND DISLIKES)".
-> ROUTE (“/reviews/:animeId/add”)
+### Logged in users can add reviews/ratings to their restaurants.
+"As a (REGISTERED USER), I want to (ADD REVIEWS AND RATINGS), so that I can (SHARE MY OPINIONS REGARDING SPECIFIC restaurants ON A PUBLIC FORUM AND KEEP TRACK OF MY LIKES AND DISLIKES)".
+> ROUTE (“/reviews/:restaurantId/add”)
 
-### **When a logged in user reviews/rates an anime, that rating affects the anime’s overall rating
-"As a (REGISTERED USER), I want to (RATE AND REVIEW ANIMES), so that I can (INFLUENCE PUBLIC OPINION ABOUT THAT ANIME AND HAVE MY OPINION REGARDING THAT ANIME HEARD)".
+### **When a logged in user reviews/rates an anime, that rating affects the restaurant's overall rating
+"As a (REGISTERED USER), I want to (RATE AND REVIEW restaurants), so that I can (INFLUENCE PUBLIC OPINION ABOUT THAT restaurant AND HAVE MY OPINION REGARDING THAT restaurant HEARD)".
 > ROUTE (same as add reviews/ratings)
 
 
