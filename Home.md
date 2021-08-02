@@ -1,1 +1,1 @@
-Welcome to the anime-list-goodreads-group-project wiki!
+Welcome to the Food-Hub-goodreads-group-project wiki!
