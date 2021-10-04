@@ -5,7 +5,5 @@
 
 [Database Schema](./database-schema)
 
-[Frontend Routes](./frontend-routes)
-
 [API Routes](./api-routes)
 
